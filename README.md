@@ -9,7 +9,7 @@
     <img src="https://img.shields.io/github/release/ayoub3bidi/mercury">
 </p>
 
-> **Solar Stack** — scaffold a customized copy with one command: see the [ecosystem map](https://github.com/ayoub3bidi/sun/blob/v1.0.0/docs/SOLAR_STACK.md)
+> Part of the **Solar Stack**: scaffold a customized copy with one command. See the [Solar Stack page](https://github.com/ayoub3bidi/sun/blob/main/docs/SOLAR_STACK.md).
 
 ## Table of content
 
@@ -266,12 +266,12 @@ pre-commit run --all-files
 
 ## How to add a new endpoint
 
-1. **Flyway migration** — add `src/migrations/V{n}__description.sql` (next version number).
-2. **Model** — add or update a SQLAlchemy model in `src/models/`.
-3. **Schema** — add Pydantic request/response schemas in `src/schemas/`.
-4. **Controller** — implement logic in `src/controllers/`.
-5. **Route** — wire the endpoint in `src/routes/` and register it in `src/restful_ressources.py`.
-6. **Tests** — add coverage under `src/integration_tests/` (and `src/unit_tests/` when appropriate).
+1. **Flyway migration**: add `src/migrations/V{n}__description.sql` (next version number).
+2. **Model**: add or update a SQLAlchemy model in `src/models/`.
+3. **Schema**: add Pydantic request/response schemas in `src/schemas/`.
+4. **Controller**: implement logic in `src/controllers/`.
+5. **Route**: wire the endpoint in `src/routes/` and register it in `src/restful_ressources.py`.
+6. **Tests**: add coverage under `src/integration_tests/` (and `src/unit_tests/` when appropriate).
 
 Run `./ci/integration-test.sh` after changes.
 

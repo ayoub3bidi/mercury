@@ -10,8 +10,8 @@ Security fixes are applied to the latest release on the `main` branch. Older tag
 
 Instead, use one of the following:
 
-1. **GitHub Security Advisories** — open a [private vulnerability report](https://github.com/ayoub3bidi/mercury/security/advisories/new) on this repository (preferred).
-2. **Maintainer contact** — reach the repository owner via GitHub profile contact options if advisories are unavailable.
+1. **GitHub Security Advisories**: open a [private vulnerability report](https://github.com/ayoub3bidi/mercury/security/advisories/new) on this repository (preferred).
+2. **Maintainer contact**: reach the repository owner via GitHub profile contact options if advisories are unavailable.
 
 Include:
 
